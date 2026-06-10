@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lady Mary Restaurant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Lady Mary Restaurant 🍽️</h1>
+    <p>Fresh food • Fast service • Affordable price</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#cart">Cart</a>
+</nav>
+
+<section class="hero">
+    <h2>Welcome 👋</h2>
+    <p>Order your favourite meals below</p>
+</section>
+
+<section id="menu">
+    <h2>Menu</h2>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1604908177522-040d6f0c6a2c" />
+        <h3>Jollof Rice</h3>
+        <p>₦1500</p>
+        <button onclick="addToCart('Jollof Rice', 1500)">Add to Cart</button>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086" />
+        <h3>Fried Chicken</h3>
+        <p>₦2000</p>
+        <button onclick="addToCart('Fried Chicken', 2000)">Add to Cart</button>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" />
+        <h3>Spaghetti</h3>
+        <p>₦1200</p>
+        <button onclick="addToCart('Spaghetti', 1200)">Add to Cart</button>
+    </div>
+
+</section>
+
+<section id="cart">
+    <h2>Your Cart 🛒</h2>
+    <ul id="cartList"></ul>
+    <h3>Total: ₦<span id="total">0</span></h3>
+
+    <button onclick="checkout()">Checkout</button>
+</section>
+
+<footer>
+    <p>© 2026 Lady Mary Restaurant</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
